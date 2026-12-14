@@ -1,0 +1,9 @@
+de:
+  site_settings:
+    open_accessible_enabled: "Den Open-Accessible-Schalter in diesem Forum anzeigen."
+    open_accessible_site_token: "Site-Schlüssel von Open Accessible. Er legt fest, welche Werkzeuge aktiv sind. Leer lassen, um alle Werkzeuge zu zeigen."
+    open_accessible_api_base: "Open-Accessible-API, die dieser Server für Einstellungen, Übersetzung und das Wörterbuch aufruft."
+    open_accessible_position: "Ecke des Schalters: bottom-right, bottom-left, top-right oder top-left."
+    open_accessible_accent: "Farbe von Schalter und Panel als Hex-Wert, zum Beispiel #0f6b5c."
+    open_accessible_language: "Panelsprache. Auto folgt der Discourse-Sprache jedes Mitglieds. Englisch, Spanisch, Französisch, Deutsch und Koreanisch laden diese Ausgaben. Andere Discourse-Sprachen nutzen das vollständige Widget, wenn die Sprache vorhanden ist."
+    open_accessible_branding: "Den Open-Accessible-Hinweis im Panel anzeigen. Ein Schlüssel eines Tarifs ohne Markenzeile gilt, solange diese Option aktiv bleibt."

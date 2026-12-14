@@ -1,0 +1,42 @@
+plugins:
+  open_accessible_enabled:
+    default: true
+    client: true
+    refresh: true
+  open_accessible_site_token:
+    default: ""
+    secret: true
+  open_accessible_api_base:
+    default: "https://api.openaccessible.com"
+    regex: '\Ahttps?://[^\s]+\z'
+  open_accessible_position:
+    default: bottom-right
+    type: enum
+    choices:
+      - bottom-right
+      - bottom-left
+      - top-right
+      - top-left
+    client: true
+    refresh: true
+  open_accessible_accent:
+    default: "#0f6b5c"
+    client: true
+    refresh: true
+    regex: '\A#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})\z'
+  open_accessible_language:
+    default: auto
+    type: enum
+    choices:
+      - auto
+      - en
+      - es
+      - fr
+      - de
+      - ko
+    client: true
+    refresh: true
+  open_accessible_branding:
+    default: true
+    client: true
+    refresh: true

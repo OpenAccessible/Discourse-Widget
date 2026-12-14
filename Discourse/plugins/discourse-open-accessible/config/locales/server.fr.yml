@@ -1,0 +1,9 @@
+fr:
+  site_settings:
+    open_accessible_enabled: "Affiche le bouton Open Accessible sur ce forum."
+    open_accessible_site_token: "Clé de site Open Accessible. Elle choisit les outils activés. Laissez-la vide pour afficher l’ensemble complet."
+    open_accessible_api_base: "API Open Accessible que ce serveur appelle pour les réglages, la traduction et le dictionnaire."
+    open_accessible_position: "Coin du bouton : bottom-right, bottom-left, top-right ou top-left."
+    open_accessible_accent: "Couleur du bouton et du panneau en hexadécimal, par exemple #0f6b5c."
+    open_accessible_language: "Langue du panneau. Auto suit la langue Discourse de chaque membre. L’anglais, l’espagnol, le français, l’allemand et le coréen chargent ces versions. Les autres langues Discourse utilisent le widget complet lorsque cette langue existe."
+    open_accessible_branding: "Affiche le crédit Open Accessible dans le panneau. Une clé d’une offre qui retire la marque est respectée tant que ce réglage reste actif."

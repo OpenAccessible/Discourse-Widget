@@ -1,0 +1,9 @@
+ko:
+  site_settings:
+    open_accessible_enabled: "이 포럼에 Open Accessible 실행 버튼을 표시합니다."
+    open_accessible_site_token: "Open Accessible 사이트 키입니다. 어떤 도구를 켤지 정합니다. 비워 두면 전체 도구가 표시됩니다."
+    open_accessible_api_base: "사이트 설정, 번역, 사전을 위해 이 서버가 호출하는 Open Accessible API입니다."
+    open_accessible_position: "버튼 위치: bottom-right, bottom-left, top-right, top-left."
+    open_accessible_accent: "버튼과 패널 색상입니다. #0f6b5c 같은 16진수 값을 사용합니다."
+    open_accessible_language: "패널 언어입니다. Auto는 각 회원의 Discourse 언어를 따릅니다. 영어, 스페인어, 프랑스어, 독일어, 한국어는 해당 위젯을 불러옵니다. 다른 Discourse 언어는 그 언어가 있으면 전체 위젯을 사용합니다."
+    open_accessible_branding: "패널에 Open Accessible 표시를 둡니다. 브랜딩을 빼는 요금제의 사이트 키는 이 설정이 켜져 있는 동안 그대로 적용됩니다."

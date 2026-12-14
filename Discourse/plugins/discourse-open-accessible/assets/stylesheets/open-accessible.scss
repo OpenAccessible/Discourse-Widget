@@ -1,0 +1,28 @@
+#oa-root {
+  color-scheme: light !important;
+}
+
+html.oa-discourse #oa-root #oa-fab,
+html.oa-discourse #oa-root #oa-panel {
+  margin-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+#reply-control.draft ~ #oa-root #oa-fab,
+#reply-control.draft ~ #oa-root #oa-panel,
+#reply-control.saving ~ #oa-root #oa-fab,
+#reply-control.saving ~ #oa-root #oa-panel {
+  margin-bottom: calc(3.25rem + env(safe-area-inset-bottom, 0px));
+}
+
+#reply-control.open ~ #oa-root #oa-fab,
+#reply-control.open ~ #oa-root #oa-panel {
+  margin-bottom: calc(min(46vh, 22rem) + env(safe-area-inset-bottom, 0px));
+}
+
+@media print {
+  #oa-root,
+  #oa-guide,
+  #oa-mask {
+    display: none !important;
+  }
+}

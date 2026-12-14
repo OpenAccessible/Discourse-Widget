@@ -1,0 +1,9 @@
+es:
+  site_settings:
+    open_accessible_enabled: "Muestra el botón de Open Accessible en este foro."
+    open_accessible_site_token: "Clave del sitio de Open Accessible. Elige qué herramientas están activas. Déjala vacía para mostrar el conjunto completo."
+    open_accessible_api_base: "API de Open Accessible a la que este servidor llama para la configuración, la traducción y el diccionario."
+    open_accessible_position: "Esquina del botón: bottom-right, bottom-left, top-right o top-left."
+    open_accessible_accent: "Color del botón y del panel en hexadecimal, por ejemplo #0f6b5c."
+    open_accessible_language: "Idioma del panel. Auto sigue el idioma de Discourse de cada miembro. Inglés, español, francés, alemán y coreano cargan esas versiones. Otros idiomas de Discourse usan el widget completo cuando ese idioma existe."
+    open_accessible_branding: "Muestra el crédito de Open Accessible en el panel. Una clave de un plan que quita la marca se respeta mientras esto sigue activo."

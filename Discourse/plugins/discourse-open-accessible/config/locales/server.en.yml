@@ -1,0 +1,9 @@
+en:
+  site_settings:
+    open_accessible_enabled: "Show the Open Accessible launcher on this forum."
+    open_accessible_site_token: "Site key from Open Accessible. It chooses which tools are enabled. Leave it blank to show the full tool set."
+    open_accessible_api_base: "Open Accessible API this server calls for site settings, translation, and the dictionary."
+    open_accessible_position: "Launcher corner: bottom-right, bottom-left, top-right, or top-left."
+    open_accessible_accent: "Launcher and panel color as a hex value, for example #0f6b5c."
+    open_accessible_language: "Panel language. Auto follows each member's Discourse language. English, Spanish, French, German, and Korean load those Open Accessible builds. Other Discourse languages use the full widget when that language exists."
+    open_accessible_branding: "Show the Open Accessible credit in the panel. A site key from a plan that removes branding is honored while this stays enabled."
